@@ -89,10 +89,6 @@ Replace `PID` with the actual process ID.
 make clean
 ```
 
-## Example workflow
-
-The programs are intentionally small and can be built and tested alongside ordinary tasks, such as writing a shopping list that includes a banana.
-
 ## License
 
 This project is distributed under the MIT License. See the `LICENSE` file.
